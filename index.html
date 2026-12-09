@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroLink Sabah — Kongsi Lori &amp; Hasil Tani (Ranau–Kundasang ke KK)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Langkau ke kandungan utama / Skip to main content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-group">
+        <div class="brand-logo" aria-hidden="true">🥬</div>
+        <div>
+          <h1 id="brand-title" class="brand-title">AgroLink Sabah</h1>
+          <p id="brand-subtitle" class="brand-subtitle">Laluan Ranau–Kundasang ke Kota Kinabalu • Kongsi Lori &amp;
+            Hasil Tani</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="control-pill" role="group" aria-label="Language toggle">
+          <button type="button" id="btn-lang-bm" class="seg-btn active" aria-pressed="true">BM</button>
+          <button type="button" id="btn-lang-en" class="seg-btn" aria-pressed="false">EN</button>
+        </div>
+
+        <div class="control-pill" role="group" aria-label="Text size">
+          <span id="font-label" class="control-label">Saiz Tulisan:</span>
+          <button type="button" id="btn-font-sm" class="seg-btn" aria-pressed="false" title="Kecil / Normal">A-</button>
+          <button type="button" id="btn-font-md" class="seg-btn active" aria-pressed="true"
+            title="Besar / Large">A</button>
+          <button type="button" id="btn-font-lg" class="seg-btn" aria-pressed="false"
+            title="Sangat Besar / Extra Large">A+</button>
+        </div>
+
+        <a id="btn-whatsapp-help" class="btn-help" target="_blank" rel="noopener noreferrer"
+          href="https://wa.me/601100000013">
+          📞 <span id="help-btn-text">Bantuan WhatsApp / Telefon</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="demo-banner" aria-label="Pilot demo notice">
+    <div class="container demo-banner-inner">
+      <span id="demo-banner-title" class="demo-badge">MOD CONTOH PILOT (DATA ILUSTRASI)</span>
+      <p id="demo-banner-body" class="demo-text"></p>
+      <button type="button" id="btn-reset-demo" class="btn-reset-demo">Set Semula Demo</button>
+    </div>
+  </section>
+
+  <section class="kpi-strip" aria-label="Pilot scope summary">
+    <div id="kpi-row" class="container kpi-grid"></div>
+  </section>
+
+  <nav class="role-nav" aria-label="Main user role navigation">
+    <div class="container role-nav-inner">
+      <span id="role-prompt" class="role-prompt">Pilih Paparan Anda:</span>
+      <div class="role-tabs" role="tablist">
+        <button type="button" role="tab" class="role-tab active" data-tab="buyer" aria-selected="true">
+          🛒 <span class="tab-label" data-key="buyer">Beli Hasil</span>
+        </button>
+        <button type="button" role="tab" class="role-tab" data-tab="farmer" aria-selected="false">
+          🌱 <span class="tab-label" data-key="farmer">Daftar Hasil</span>
+        </button>
+        <button type="button" role="tab" class="role-tab" data-tab="driver" aria-selected="false">
+          🚚 <span class="tab-label" data-key="driver">Kongsi Lori</span>
+        </button>
+        <button type="button" role="tab" class="role-tab" data-tab="corridor" aria-selected="false">
+          🗺️ <span class="tab-label" data-key="corridor">Laluan &amp; Data</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" class="container main-wrap">
+    <section id="panel-buyer" class="tab-panel active" role="tabpanel"></section>
+    <section id="panel-farmer" class="tab-panel" role="tabpanel" hidden></section>
+    <section id="panel-driver" class="tab-panel" role="tabpanel" hidden></section>
+    <section id="panel-corridor" class="tab-panel" role="tabpanel" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">
+        AgroLink Sabah • UMS KT34302 Technopreneurship (Group 13) • Ranau/Kundasang ↔ Kota Kinabalu Pilot Prototype
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/__/firebase/10.12.2/firebase-app-compat.js"></script>
+  <script src="/__/firebase/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="/__/firebase/init.js"></script>
+  <script type="module" src="./src/app.js"></script>
+</body>
+
+</html>
